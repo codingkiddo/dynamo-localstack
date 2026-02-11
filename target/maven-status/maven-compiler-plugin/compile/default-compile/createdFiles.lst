@@ -1,1 +1,9 @@
+META-INF/maven/com.codingkiddo.dynamolocalstack/dynamo-localstack/pom.xml
+com/codingkiddo/dynamolocalstack/controller/OrderController.class
 com/codingkiddo/dynamolocalstack/DynamoLocalstackApplication.class
+META-INF/maven/com.codingkiddo.dynamolocalstack/dynamo-localstack/pom.properties
+com/codingkiddo/dynamolocalstack/model/OrderEvent.class
+com/codingkiddo/dynamolocalstack/worker/OrderConsumer.class
+com/codingkiddo/dynamolocalstack/InfraBootstrapper.class
+com/codingkiddo/dynamolocalstack/config/AwsClientsConfig.class
+META-INF/MANIFEST.MF
