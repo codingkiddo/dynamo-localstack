@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+app:
+  aws:
+    region: us-east-1
+    endpoint: http://localhost:4566
+    accessKey: test
+    secretKey: test
+  sqs:
+    queueName: orders-queue
+  dynamodb:
+    tableName: Orders
+
+spring:
+  task:
+    scheduling:
+      pool:
+        size: 2
+
+logging:
+  level:
+    root: INFO
